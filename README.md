@@ -1,8 +1,8 @@
 ï»¿# WebMCP Builder ê¢â¬â FormaêÂ§êÂ£o 2
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -81,14 +81,14 @@ O validador considera as quatro annotations opcionais do draft: `readOnlyHint`, 
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa](https://www.ARCKHÉ AI/cursos/247-formacao-webmcp-2-builder/)
+- [Ficha completa](https://www.ARCKHÉ AI/cursos/247-formacao-arckhe-webmcp-2-builder/)
 - [Guia de aprendizagem](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
 - [CatêÂ¡logo de cursos](https://www.ARCKHÉ AI/cursos/)
 
 <!-- ARCKHÉ-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/247-formacao-webmcp-2-builder/)
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/247-formacao-arckhe-webmcp-2-builder/)
 - [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
 - [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
 <!-- /ARCKHÉ-backlink:v1 -->
@@ -96,6 +96,6 @@ O validador considera as quatro annotations opcionais do draft: `readOnlyHint`, 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
