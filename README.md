@@ -77,14 +77,14 @@ O validador considera as quatro annotations opcionais do draft: `readOnlyHint`, 
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/cursos/247-formacao-webmcp-2-builder/)
-- [Guia de aprendizagem](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/aprender-inteligencia-artificial/)
-- [Catálogo de cursos](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/cursos/)
+- [Ficha completa](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/)
+- [Guia de aprendizagem](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/)
+- [Catálogo de cursos](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/)
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/cursos/247-formacao-webmcp-2-builder/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-webmcp-2-builder/)
 <!-- /arckhe-backlink:v1 -->
